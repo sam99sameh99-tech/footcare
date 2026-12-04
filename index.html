@@ -9,7 +9,7 @@
 <meta property="og:title" content="Medicinsk fotvård &amp; massage i Igelboda | Lyaan, Saltsjöbaden">
 <meta property="og:description" content="Medicinsk fotvård i Igelboda, Saltsjöbaden. Fotvård, hembesök och massage. Boka tid via Bokadirekt.">
 <meta property="og:locale" content="sv_SE">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "Lyaan Medicinsk Fotvård", "alternateName": ["Lyan Medicinsk Fotvård - Igelboda", "Lyan medicinsk fotvård", "Medicinsk fotvård Igelboda"], "description": "Medicinsk fotvård i Igelboda, Saltsjöbaden. Fotvård, hembesök, kroppsmassage, fotmassage och ansiktsmassage.", "url": "https://lyaan.se/", "logo": "https://lyaan.se/favicon-512.png", "image": "https://lyaan.se/favicon-512.png", "telephone": "+4687178080", "email": "info@lyaan.se", "address": {"@type": "PostalAddress", "streetAddress": "Vinterbrinksvägen 55A", "postalCode": "133 32", "addressLocality": "Saltsjöbaden", "addressRegion": "Stockholms län", "addressCountry": "SE"}, "areaServed": ["Igelboda", "Saltsjöbaden", "Nacka"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"}], "sameAs": ["https://www.bokadirekt.se/places/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318", "https://www.instagram.com/lyaan.se/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "Lyaan Medicinsk Fotvård", "alternateName": ["Lyan Medicinsk Fotvård - Igelboda", "Lyan medicinsk fotvård", "Medicinsk fotvård Igelboda"], "description": "Medicinsk fotvård i Igelboda, Saltsjöbaden. Fotvård, friskvårdande fotvård (friskvårdsbidrag), hembesök, kroppsmassage, fotmassage och ansiktsmassage.", "url": "https://lyaan.se/", "logo": "https://lyaan.se/favicon-512.png", "image": "https://lyaan.se/favicon-512.png", "telephone": "+4687178080", "email": "info@lyaan.se", "address": {"@type": "PostalAddress", "streetAddress": "Vinterbrinksvägen 55A", "postalCode": "133 32", "addressLocality": "Saltsjöbaden", "addressRegion": "Stockholms län", "addressCountry": "SE"}, "areaServed": ["Igelboda", "Saltsjöbaden", "Nacka"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"}], "sameAs": ["https://www.bokadirekt.se/places/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318", "https://www.instagram.com/lyaan.se/"]}</script>
 <meta property="og:url" content="https://lyaan.se/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://lyaan.se/">
@@ -107,6 +107,7 @@
 
   /* Services */
   .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (min-width:1001px){.services-grid .service:last-child:nth-child(3n+1){grid-column:2}}
   .service{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
   .service:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
   .service-icon{width:56px;height:56px;border-radius:16px;background:var(--sage-light);display:grid;place-items:center;margin-bottom:20px}
@@ -490,6 +491,20 @@
           <a href="#" class="btn btn-outline bd-link" data-service="s3" target="_blank" rel="noopener" data-i18n="btn_choose">Boka</a>
         </article>
         <article class="service">
+          <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#004D57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 7-7 7-11a7 7 0 0 0-14 0c0 4 3 8 7 11z"/><path d="M12 8v6M9 11h6"/></svg></div>
+          <h3 data-i18n="s6_title">Fotvård friskvård – hel behandling</h3><span class="tag" data-i18n="tag_friskvard">Friskvård</span>
+          <p data-i18n="s6_desc">Friskvårdande fotvård för friska fötter. Fotbad, klippning och filning av naglar, borttagning av hård hud och förhårdnader samt fotmassage med fuktgivande kräm. Kan betalas med friskvårdsbidrag (t.ex. Epassi och Benifex).</p>
+          <div class="service-meta"><span class="price" data-set="pris-s6">750 kr</span><span class="time" data-set="tid-s6">45 min</span></div>
+          <a href="#" class="btn btn-outline bd-link" data-service="s6" target="_blank" rel="noopener" data-i18n="btn_choose">Boka</a>
+        </article>
+        <article class="service">
+          <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#004D57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 7-7 7-11a7 7 0 0 0-14 0c0 4 3 8 7 11z"/><path d="M12 8v6M9 11h6"/></svg></div>
+          <h3 data-i18n="s7_title">Fotvård friskvård – delbehandling</h3><span class="tag" data-i18n="tag_friskvard">Friskvård</span>
+          <p data-i18n="s7_desc">En snabb uppfräschning: klippning och filning av naglar eller borttagning av hård hud. Kan betalas med friskvårdsbidrag (t.ex. Epassi och Benifex).</p>
+          <div class="service-meta"><span class="price" data-set="pris-s7">550 kr</span><span class="time" data-set="tid-s7">30 min</span></div>
+          <a href="#" class="btn btn-outline bd-link" data-service="s7" target="_blank" rel="noopener" data-i18n="btn_choose">Boka</a>
+        </article>
+        <article class="service">
           <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#004D57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M7 10l5-1 5 1M9 21l3-7 3 7"/></svg></div>
           <h3 data-i18n="s4_title">Kroppsmassage</h3>
           <p data-i18n="s4_desc">Avslappnande massage som löser upp spänningar i rygg, nacke och axlar.</p>
@@ -757,12 +772,14 @@
     oppettiderKort: { sv: "Mån, ons–fre 08–19", en: "Mon, Wed–Fri 8–19" },
 
     // ----- Tjänster: pris, tid och bokningslänk -----
-    // s1–s5 = korten under "Tjänster", i samma ordning som på sidan.
+    // s1–s7 = korten under "Tjänster" (på sidan: s1, s2, s3, s6, s7, s4, s5).
     // Namn och beskrivning ändras längre ner i texterna (s1_title, s1_desc ...).
     tjanster: {
       s1: { pris: "650 kr", tid: "45 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/medicinsk-fotvard-hel-behandling-1715656?ss=1715656" },            // Medicinsk fotvård – hel behandling
       s2: { pris: "450 kr", tid: "30 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/medicinsk-fotvard-del-behandling-1715660?ss=1715660" },            // Medicinsk fotvård – delbehandling
       s3: { pris: "750 kr", tid: "60 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/medicinsk-fotvard-ambulerande-hembesok-3502437?ss=3502437" },    // Hembesök
+      s6: { pris: "750 kr", tid: "45 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/fotvard-friskvard-hel-behandling-3566365?ss=3566365" },              // Fotvård friskvård – hel behandling
+      s7: { pris: "550 kr", tid: "30 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/fotvard-friskvard-del-behandling-3566364?ss=3566364" },              // Fotvård friskvård – delbehandling
       s4: { pris: "450 kr", tid: "30 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/kroppsmassage-30-min-1749028?ss=1749028" },                       // Kroppsmassage 30 min
       s5: { pris: "750 kr", tid: "60 min", lank: "https://www.bokadirekt.se/boka-tjanst/lyaan-medicinsk-fotvard-igelboda-saltsjobaden-44318/kroppsmassage-60-min-ansikte-eller-fotmassage-1749030?ss=1749030" } // Kroppsmassage 60 min + ansikte/fot
     },
@@ -820,6 +837,8 @@
       s1_title:"Medicinsk fotvård – hel behandling", s1_desc:"Komplett behandling: nagelvård, förhårdnader, liktornar och nageltrång. Utförs hygieniskt med sterila instrument.",
       s2_title:"Medicinsk fotvård – delbehandling", s2_desc:"Kortare behandling när du bara behöver hjälp med en del, t.ex. naglar eller förhårdnader.",
       s3_title:"Medicinsk fotvård – hembesök", s3_desc:"För dig som har svårt att ta dig till oss. Vi kommer hem till dig med all utrustning.",
+      s6_title:"Fotvård friskvård – hel behandling", s6_desc:"Friskvårdande fotvård för friska fötter. Fotbad, klippning och filning av naglar, borttagning av hård hud och förhårdnader samt fotmassage med fuktgivande kräm. Kan betalas med friskvårdsbidrag (t.ex. Epassi och Benifex).",
+      s7_title:"Fotvård friskvård – delbehandling", s7_desc:"En snabb uppfräschning: klippning och filning av naglar eller borttagning av hård hud. Kan betalas med friskvårdsbidrag (t.ex. Epassi och Benifex).",
       s4_title:"Kroppsmassage", s4_desc:"Avslappnande massage som löser upp spänningar i rygg, nacke och axlar.",
       s5_title:"Kroppsmassage + ansikts- eller fotmassage", s5_desc:"Helkroppsmassage kombinerad med valfri ansiktsmassage eller fotmassage för total avkoppling.",
       tag_friskvard:"Friskvård",
@@ -856,6 +875,8 @@
       s1_title:"Medical foot care – full treatment", s1_desc:"Complete treatment: nail care, calluses, corns and ingrown nails. Performed hygienically with sterile instruments.",
       s2_title:"Medical foot care – partial treatment", s2_desc:"A shorter treatment when you only need help with one area, such as nails or calluses.",
       s3_title:"Medical foot care – home visit", s3_desc:"For those who find it hard to visit us. We come to your home with all the equipment.",
+      s6_title:"Wellness foot care – full treatment", s6_desc:"Preventive foot care for healthy feet. Foot bath, nail clipping and filing, removal of hard skin and calluses, finished with a foot massage and moisturising cream. Can be paid with your wellness allowance (e.g. Epassi and Benifex).",
+      s7_title:"Wellness foot care – partial treatment", s7_desc:"A quick refresh: nail clipping and filing or removal of hard skin. Can be paid with your wellness allowance (e.g. Epassi and Benifex).",
       s4_title:"Body massage", s4_desc:"A relaxing massage that releases tension in the back, neck and shoulders.",
       s5_title:"Body massage + facial or foot massage", s5_desc:"Full-body massage combined with your choice of facial or foot massage for complete relaxation.",
       tag_friskvard:"Wellness allowance",
